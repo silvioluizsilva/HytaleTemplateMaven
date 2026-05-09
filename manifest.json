@@ -1,0 +1,24 @@
+{
+    "Group": "SLS",
+    "Name": "TemplateMaven",
+    "Version": "0.0.1",
+    "Description": "Plugin de gerenciamento SLS",
+    "Authors": [
+        {
+            "Name": "Sílvio Luiz da Silva",
+			"Email": "falecom@silvioluizsilva.net.br",
+			"Url": "https://www.silvioluizsilva.net.br"
+		}
+    ],
+    "Website": "silvioluizsilva.net.br",
+    "ServerVersion": "2026.03.26-92489d5e7",
+    "Dependencies": {
+        
+    },
+    "OptionalDependencies": {
+        
+    },
+    "DisabledByDefault": false,
+	"IncludesAssetPack": true,
+    "Main": "br.net.silvioluizsilva.templatemaven.TemplateMaven"
+}
